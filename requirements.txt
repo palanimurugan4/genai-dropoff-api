@@ -1,0 +1,7 @@
+pandas
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+pydantic-ai
+boto3
